@@ -81,7 +81,7 @@ target MER          = net revenue / target ad allowance
 
 The two calculators model returns differently. Real Margin puts returns entirely into cost per return. Breakeven ROAS subtracts refunded revenue and assumes the product cost of a returned item is recovered. Both count outbound shipping and payment processing on every order.
 
-The opening text of the live Breakeven ROAS page shows 2.28x for its 15%-return example. With the page's default $8 return cost, the live calculator's formula gives 2.32x. This library uses that formula.
+With the live Breakeven ROAS page's default $8 return cost, its 15%-return example gives 2.32x. This library uses the same formula.
 
 The Digital Product preset uses Gumroad's 10% rate plus the default $0.30 fixed fee. It leaves out Gumroad's $0.50 direct-sale fee and additional payment processing; edit the fees to match your account.
 
