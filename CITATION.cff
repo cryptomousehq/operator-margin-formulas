@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+type: software
+title: "Operator Margin Formulas"
+authors:
+  - name: "CryptoMouse"
+url: "https://crypto-mouse.com/real-margin-calculator/"
+repository-code: "https://github.com/cryptomousehq/operator-margin-formulas"
+version: "1.0.0"
+date-released: 2026-12-28
+license: MIT
+keywords:
+  - profit-margin
+  - roas
+  - unit-economics
+  - ecommerce
+  - pricing
+  - calculator
+  - python
