@@ -1,0 +1,45 @@
+{
+  "verified": "2026-12-28",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/real-margin-calculator/",
+  "margin_examples": [
+    {
+      "id": "shopify_example",
+      "label": "Illustrative owned-site order",
+      "price": 75,
+      "shipping_charged": 0,
+      "cogs": 22,
+      "packaging": 0,
+      "shipping_label": 9,
+      "platform_fee_pct": 0,
+      "platform_fixed": 0,
+      "payment_fee_pct": 2.9,
+      "payment_fixed": 0.3,
+      "ad_spend": 10,
+      "return_rate_pct": 19.3,
+      "return_cost": 8,
+      "target_margin_pct": 15,
+      "notes": "Constructed illustration: price, product cost, shipping, fees, and returns from the Breakeven ROAS default; ad spend of $10 and target of 15% are illustrative. Shopify monthly plan excluded.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    },
+    {
+      "id": "zero_inputs",
+      "label": "Real Margin Calculator starting values",
+      "price": 0,
+      "shipping_charged": 0,
+      "cogs": 0,
+      "packaging": 0,
+      "shipping_label": 0,
+      "platform_fee_pct": 0,
+      "platform_fixed": 0,
+      "payment_fee_pct": 0,
+      "payment_fixed": 0,
+      "ad_spend": 0,
+      "return_rate_pct": 0,
+      "return_cost": 0,
+      "target_margin_pct": 0,
+      "notes": "All inputs on the Real Margin Calculator start at zero.",
+      "source_url": "https://crypto-mouse.com/real-margin-calculator/"
+    }
+  ]
+}

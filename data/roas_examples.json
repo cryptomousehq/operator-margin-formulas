@@ -1,0 +1,77 @@
+{
+  "verified": "2026-12-28",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/breakeven-roas-calculator/",
+  "roas_examples": [
+    {
+      "id": "intro_example",
+      "label": "Opening example",
+      "aov": 75,
+      "cogs": 22,
+      "shipping": 9,
+      "return_rate_pct": 15,
+      "return_cost": 8,
+      "fee_pct": 2.9,
+      "fixed_fee": 0.3,
+      "target_profit_pct": 15,
+      "notes": "Example in the page opening.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    },
+    {
+      "id": "dtc_apparel",
+      "label": "DTC Apparel (19.3% NRF return)",
+      "aov": 75,
+      "cogs": 22,
+      "shipping": 9,
+      "return_rate_pct": 19.3,
+      "return_cost": 8,
+      "fee_pct": 2.9,
+      "fixed_fee": 0.3,
+      "target_profit_pct": 15,
+      "notes": "Illustrative calculator preset. DTC Apparel is also the calculator default.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    },
+    {
+      "id": "consumables_beauty",
+      "label": "Consumables / Beauty (6% return)",
+      "aov": 55,
+      "cogs": 14,
+      "shipping": 7,
+      "return_rate_pct": 6,
+      "return_cost": 6,
+      "fee_pct": 2.9,
+      "fixed_fee": 0.3,
+      "target_profit_pct": 20,
+      "notes": "Illustrative calculator preset.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    },
+    {
+      "id": "home_gear",
+      "label": "Home / Gear ($140 AOV)",
+      "aov": 140,
+      "cogs": 48,
+      "shipping": 14,
+      "return_rate_pct": 12,
+      "return_cost": 12,
+      "fee_pct": 2.9,
+      "fixed_fee": 0.3,
+      "target_profit_pct": 15,
+      "notes": "Illustrative calculator preset.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    },
+    {
+      "id": "digital_product",
+      "label": "Digital Product (Gumroad 10%)",
+      "aov": 49,
+      "cogs": 0,
+      "shipping": 0,
+      "return_rate_pct": 3,
+      "return_cost": 0,
+      "fee_pct": 10,
+      "fixed_fee": 0.3,
+      "target_profit_pct": 30,
+      "notes": "Illustrative calculator preset using Gumroad 10%; excludes Gumroad fixed and payment processing fees.",
+      "source_url": "https://crypto-mouse.com/breakeven-roas-calculator/"
+    }
+  ]
+}

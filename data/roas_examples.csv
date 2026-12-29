@@ -1,0 +1,6 @@
+id,label,aov,cogs,shipping,return_rate_pct,return_cost,fee_pct,fixed_fee,target_profit_pct,notes,source_url
+intro_example,Opening example,75,22,9,15,8,2.9,0.3,15,Example in the page opening.,https://crypto-mouse.com/breakeven-roas-calculator/
+dtc_apparel,DTC Apparel (19.3% NRF return),75,22,9,19.3,8,2.9,0.3,15,Illustrative calculator preset. DTC Apparel is also the calculator default.,https://crypto-mouse.com/breakeven-roas-calculator/
+consumables_beauty,Consumables / Beauty (6% return),55,14,7,6,6,2.9,0.3,20,Illustrative calculator preset.,https://crypto-mouse.com/breakeven-roas-calculator/
+home_gear,Home / Gear ($140 AOV),140,48,14,12,12,2.9,0.3,15,Illustrative calculator preset.,https://crypto-mouse.com/breakeven-roas-calculator/
+digital_product,Digital Product (Gumroad 10%),49,0,0,3,0,10,0.3,30,Illustrative calculator preset using Gumroad 10%; excludes Gumroad fixed and payment processing fees.,https://crypto-mouse.com/breakeven-roas-calculator/

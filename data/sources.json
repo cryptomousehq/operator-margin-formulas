@@ -1,0 +1,71 @@
+{
+  "verified": "2026-12-28",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/breakeven-roas-calculator/",
+  "sources": [
+    {
+      "id": "real_margin",
+      "title": "CryptoMouse Real Margin Calculator",
+      "url": "https://crypto-mouse.com/real-margin-calculator/",
+      "checked": "2026-12-28",
+      "status": "live_tool_page",
+      "notes": "Real margin formulas are from the CryptoMouse Real Margin Calculator made available after email signup."
+    },
+    {
+      "id": "breakeven_roas",
+      "title": "CryptoMouse Breakeven ROAS Calculator",
+      "url": "https://crypto-mouse.com/breakeven-roas-calculator/",
+      "checked": "2026-12-28",
+      "status": "live_tool_page",
+      "notes": "ROAS formulas, defaults, and preset examples."
+    },
+    {
+      "id": "nrf",
+      "title": "NRF & Happy Returns (Oct 15, 2025) — 2025 Retail Returns Landscape",
+      "url": "https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "meta",
+      "title": "Meta Business Help Center — Purchase ROAS",
+      "url": "https://www.facebook.com/business/help/721503286071276",
+      "checked": "2026-12-28",
+      "status": "live_page_only",
+      "notes": "Primary page returned no readable content on December 28, 2026; definition taken from the CryptoMouse page."
+    },
+    {
+      "id": "google",
+      "title": "Google Ads Help — About Target ROAS bidding",
+      "url": "https://support.google.com/google-ads/answer/6268637",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "stripe_refunds",
+      "title": "Stripe Documentation — Refunds",
+      "url": "https://docs.stripe.com/refunds",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "shopify",
+      "title": "Shopify Pricing",
+      "url": "https://www.shopify.com/pricing",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "gumroad_help",
+      "title": "Gumroad Help Center — Gumroad fees",
+      "url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    }
+  ]
+}

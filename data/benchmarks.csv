@@ -1,0 +1,4 @@
+id,metric,value,unit,source_url,notes
+nrf_online_returns,"Estimated US online return rate, 2025",19.3,percent,https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025,"Retailers estimate published October 15, 2025."
+nrf_overall_returns,"Estimated US overall retail return rate, 2025",15.8,percent,https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025,"Retailers estimate published October 15, 2025."
+nrf_total_returns,"Estimated US total returns, 2025",849.9,USD billions,https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025,"Retailers estimate published October 15, 2025."
